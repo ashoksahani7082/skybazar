@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky Bazar - App Download</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Noto Sans Devanagari for crisp English & Hindi typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans Devanagari', 'sans-serif'],
+                    },
+                    colors: {
+                        brandBlue: '#2b479b',
+                        brandOrange: '#f59e0b',
+                        btnBlueStart: '#3b66e8',
+                        btnBlueEnd: '#2b4ed4',
+                    },
+                    boxShadow: {
+                        'card': '0 20px 50px rgba(30, 58, 138, 0.12), 0 4px 15px rgba(0, 0, 0, 0.05)',
+                        'cta': '0 10px 25px -5px rgba(43, 78, 212, 0.55)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-[#e8edf5] to-[#dce4f0] flex items-center justify-center p-4 sm:p-6 font-sans antialiased">
+
+    <!-- Main Centered Card Container -->
+    <main class="w-full max-w-[420px] bg-white rounded-[2rem] shadow-card px-6 py-8 sm:px-8 sm:py-10 text-center transition-all duration-300">
+        
+        <!-- Circular App Logo -->
+        <div class="flex justify-center mb-4">
+            <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full border-2 border-gray-100 shadow-sm overflow-hidden bg-gray-50 flex items-center justify-center">
+                <!-- Replace the src below with your actual logo image URL -->
+                <img 
+                    src="https://placehold.co/120x120/2b479b/ffffff?text=Sky+Bazar" 
+                    alt="Sky Bazar Logo" 
+                    class="w-full h-full object-cover"
+                    onerror="this.onerror=null; this.src='https://placehold.co/120x120/2b479b/ffffff?text=SB';"
+                >
+            </div>
+        </div>
+
+        <!-- App Title -->
+        <h1 class="text-3xl sm:text-[34px] font-extrabold text-brandBlue tracking-tight leading-tight">
+            Sky bazar
+        </h1>
+
+        <!-- Downloads Counter -->
+        <p class="text-gray-600 text-sm sm:text-[15px] font-medium tracking-wide mt-2">
+            --- 487K+ DOWNLOADS ---
+        </p>
+
+        <!-- Tagline -->
+        <p class="text-gray-600 text-[15px] sm:text-base font-medium mt-1.5">
+            India's <span class="text-amber-500 font-bold">No.1</span> Online <span class="text-amber-500 font-bold">Matka</span> Application
+        </p>
+
+        <!-- Features Section -->
+        <section class="mt-7 text-left px-1 sm:px-2">
+            <!-- Hindi Heading -->
+            <h2 class="text-amber-500 text-xl sm:text-[22px] font-bold mb-4">
+                विशेषताएँ :-
+            </h2>
+
+            <!-- Features List -->
+            <ul class="space-y-3.5 text-gray-900 font-bold text-base sm:text-[17px]">
+                <li class="flex items-center gap-3">
+                    <span class="text-xl leading-none select-none" aria-hidden="true">📊</span>
+                    <span>Deposit - ₹100</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="text-xl leading-none select-none" aria-hidden="true">🎯</span>
+                    <span>Withdrawal – ₹1000</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="text-xl leading-none select-none" aria-hidden="true">💰</span>
+                    <span>Minimum bet 5 into</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="text-xl leading-none select-none" aria-hidden="true">🔒</span>
+                    <span>Secured &amp; Play</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="text-xl leading-none select-none" aria-hidden="true">📞</span>
+                    <span>24×7 Help Support</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Download CTA Button -->
+        <div class="mt-8 mb-5">
+            <button 
+                id="downloadBtn"
+                type="button"
+                class="inline-flex items-center justify-center px-9 py-3.5 rounded-full bg-gradient-to-b from-btnBlueStart to-btnBlueEnd text-white font-bold text-lg shadow-cta hover:brightness-110 active:scale-95 transition-all duration-200 cursor-pointer focus:outline-none focus:ring-4 focus:ring-blue-300"
+            >
+                Download App
+            </button>
+        </div>
+
+        <!-- Bottom Info & Highlights -->
+        <div class="space-y-1.5">
+            <p class="text-red-600 font-bold text-base sm:text-[17px]">
+                24×7 Customer Support
+            </p>
+            <p class="text-amber-400/90 font-bold text-[15px] sm:text-base flex items-center justify-center gap-1">
+                <span>⚡</span>
+                <span>Hurry! Limited-time bonus for new users</span>
+                <span>⚡</span>
+            </p>
+            <p class="text-gray-500 text-xs sm:text-[13px] pt-2.5 font-medium">
+                Minimum Deposit ₹100 &bull; Minimum Withdrawal ₹1000
+            </p>
+        </div>
+    </main>
+
+    <!-- Custom Download Status Modal (replaces browser alert) -->
+    <div id="downloadModal" class="fixed inset-0 bg-black/50 backdrop-blur-xs hidden items-center justify-center p-4 z-50 transition-opacity">
+        <div class="bg-white rounded-3xl max-w-sm w-full p-6 text-center shadow-2xl transform transition-all">
+            <div class="w-14 h-14 mx-auto rounded-full bg-blue-50 text-brandBlue flex items-center justify-center text-2xl mb-3">
+                ⬇️
+            </div>
+            <h3 class="text-lg font-bold text-gray-900">Download Starting...</h3>
+            <p class="text-sm text-gray-600 mt-1.5">
+                Sky Bazar App download link yahan connect kiya ja sakta hai. Apna actual APK URL script mein update karein.
+            </p>
+            <button 
+                id="closeModalBtn"
+                type="button"
+                class="mt-5 w-full py-2.5 rounded-full bg-brandBlue text-white font-semibold hover:bg-blue-800 active:scale-95 transition-all cursor-pointer"
+            >
+                OK
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript for Interactive Download Action -->
+    <script>
+        try {
+            const downloadBtn = document.getElementById('downloadBtn');
+            const downloadModal = document.getElementById('downloadModal');
+            const closeModalBtn = document.getElementById('closeModalBtn');
+
+            // Replace this with your actual app download link (e.g., "https://yourdomain.com/app.apk")
+            const APP_DOWNLOAD_URL = "";
+
+            const openModal = () => {
+                downloadModal.classList.remove('hidden');
+                downloadModal.classList.add('flex');
+            };
+
+            const closeModal = () => {
+                downloadModal.classList.add('hidden');
+                downloadModal.classList.remove('flex');
+            };
+
+            downloadBtn.addEventListener('click', () => {
+                if (APP_DOWNLOAD_URL) {
+                    window.location.href = APP_DOWNLOAD_URL;
+                } else {
+                    openModal();
+                }
+            });
+
+            closeModalBtn.addEventListener('click', closeModal);
+
+            // Close modal when clicking outside the dialog box
+            downloadModal.addEventListener('click', (event) => {
+                if (event.target === downloadModal) {
+                    closeModal();
+                }
+            });
+        } catch (error) {
+            console.error('Initialization error:', error);
+        }
+    </script>
+</body>
+</html>
