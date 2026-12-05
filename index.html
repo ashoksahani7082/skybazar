@@ -99,13 +99,14 @@
 
         <!-- Download CTA Button -->
         <div class="mt-8 mb-5">
-            <button 
+            <a
                 id="downloadBtn"
-                type="button"
+                href="/skybazar1.3.apk"
+                download="skybazar1.3.apk"
                 class="inline-flex items-center justify-center px-9 py-3.5 rounded-full bg-gradient-to-b from-btnBlueStart to-btnBlueEnd text-white font-bold text-lg shadow-cta hover:brightness-110 active:scale-95 transition-all duration-200 cursor-pointer focus:outline-none focus:ring-4 focus:ring-blue-300"
             >
                 Download App
-            </button>
+            </a>
         </div>
 
         <!-- Bottom Info & Highlights -->
@@ -124,65 +125,9 @@
         </div>
     </main>
 
-    <!-- Custom Download Status Modal (replaces browser alert) -->
-    <div id="downloadModal" class="fixed inset-0 bg-black/50 backdrop-blur-xs hidden items-center justify-center p-4 z-50 transition-opacity">
-        <div class="bg-white rounded-3xl max-w-sm w-full p-6 text-center shadow-2xl transform transition-all">
-            <div class="w-14 h-14 mx-auto rounded-full bg-blue-50 text-brandBlue flex items-center justify-center text-2xl mb-3">
-                ⬇️
-            </div>
-            <h3 class="text-lg font-bold text-gray-900">Download Starting...</h3>
-            <p class="text-sm text-gray-600 mt-1.5">
-                Sky Bazar App download link yahan connect kiya ja sakta hai. Apna actual APK URL script mein update karein.
-            </p>
-            <button 
-                id="closeModalBtn"
-                type="button"
-                class="mt-5 w-full py-2.5 rounded-full bg-brandBlue text-white font-semibold hover:bg-blue-800 active:scale-95 transition-all cursor-pointer"
-            >
-                OK
-            </button>
-        </div>
-    </div>
-
-    <!-- JavaScript for Interactive Download Action -->
     <script>
-        try {
-            const downloadBtn = document.getElementById('downloadBtn');
-            const downloadModal = document.getElementById('downloadModal');
-            const closeModalBtn = document.getElementById('closeModalBtn');
-
-            // Replace this with your actual app download link (e.g., "https://yourdomain.com/app.apk")
-            const APP_DOWNLOAD_URL = "";
-
-            const openModal = () => {
-                downloadModal.classList.remove('hidden');
-                downloadModal.classList.add('flex');
-            };
-
-            const closeModal = () => {
-                downloadModal.classList.add('hidden');
-                downloadModal.classList.remove('flex');
-            };
-
-            downloadBtn.addEventListener('click', () => {
-                if (APP_DOWNLOAD_URL) {
-                    window.location.href = APP_DOWNLOAD_URL;
-                } else {
-                    openModal();
-                }
-            });
-
-            closeModalBtn.addEventListener('click', closeModal);
-
-            // Close modal when clicking outside the dialog box
-            downloadModal.addEventListener('click', (event) => {
-                if (event.target === downloadModal) {
-                    closeModal();
-                }
-            });
-        } catch (error) {
-            console.error('Initialization error:', error);
-        }
+        // The APK is hosted in this repository's public root.
+        // The same-origin download attribute prompts a direct file download.
     </script>
 </body>
 </html>
