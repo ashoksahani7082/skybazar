@@ -1,151 +1,107 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Meta Pixel Code -->
-    <script>
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '1166378795976717');
-      fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=1166378795976717&ev=PageView&noscript=1"
-      alt=""
-    /></noscript>
-    <!-- End Meta Pixel Code -->
-    <title>Sky Bazar - App Download</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter & Noto Sans Devanagari for crisp English & Hindi typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@600;700&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'Noto Sans Devanagari', 'sans-serif'],
-                    },
-                    colors: {
-                        brandBlue: '#8f1d22',
-                        brandOrange: '#c99a36',
-                        btnBlueStart: '#b92d32',
-                        btnBlueEnd: '#8f1d22',
-                    },
-                    boxShadow: {
-                        'card': '0 24px 60px rgba(125, 74, 25, 0.13), 0 5px 18px rgba(120, 35, 35, 0.06)',
-                        'cta': '0 12px 28px -6px rgba(143, 29, 34, 0.32)',
-                    }
-                }
-            }
-        }
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1166378795976717');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1166378795976717&ev=PageView&noscript=1" alt=""></noscript>
+  <!-- End Meta Pixel Code -->
+  <meta name="theme-color" content="#100d24">
+  <title>Sky Bazar | App Download</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#f8f7ff;--muted:#b9b5ce;--purple:#9b5cff;--pink:#ed65c8;--gold:#ffd88a;--panel:#1b1735;--line:rgba(255,255,255,.12)}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;padding:28px 16px;display:grid;place-items:center;color:var(--ink);font-family:Inter,"Noto Sans Devanagari",sans-serif;background:radial-gradient(ellipse at 15% 8%,rgba(155,92,255,.28),transparent 34%),radial-gradient(ellipse at 90% 85%,rgba(237,101,200,.18),transparent 32%),#100d24}
+    .shell{width:100%;max-width:460px;position:relative;isolation:isolate}
+    .glow{position:absolute;inset:8% -4%;z-index:-1;background:linear-gradient(135deg,#8c4dff,#ee63c8);filter:blur(65px);opacity:.22}
+    .card{overflow:hidden;border:1px solid rgba(255,255,255,.16);border-radius:30px;background:linear-gradient(155deg,rgba(38,31,72,.97),rgba(22,18,47,.98) 58%,rgba(31,22,58,.98));box-shadow:0 28px 80px rgba(0,0,0,.45)}
+    .topline{height:5px;background:linear-gradient(90deg,#7c45ff,#ee65c8,#ffd88a)}
+    .inner{padding:30px 25px 26px;text-align:center}
+    .brandrow{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:17px}
+    .logo{width:76px;height:76px;border-radius:24px;display:grid;place-items:center;background:linear-gradient(145deg,#a56aff,#5d35c9 58%,#35206f);border:1px solid rgba(255,255,255,.28);box-shadow:0 12px 30px rgba(130,76,255,.3),inset 0 1px rgba(255,255,255,.35);font-weight:900;font-size:25px;letter-spacing:-2px}
+    .brand{text-align:left}
+    .brand small{display:block;color:var(--gold);font-size:10px;letter-spacing:2.5px;font-weight:800;margin-bottom:4px}
+    h1{font-size:32px;line-height:1;margin:0;font-weight:900;letter-spacing:-1.2px}
+    .brand span{color:#cbb1ff}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid rgba(255,216,138,.3);border-radius:999px;background:rgba(255,216,138,.08);color:#ffe3ac;font-size:11px;font-weight:800;letter-spacing:1.2px}
+    .dot{width:7px;height:7px;border-radius:50%;background:#6df0b4;box-shadow:0 0 12px #6df0b4}
+    .headline{font-size:21px;line-height:1.45;font-weight:800;margin:17px 0 6px}
+    .sub{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:22px 0 20px}
+    .stat{padding:13px 10px;border-radius:17px;text-align:left;background:linear-gradient(135deg,rgba(255,255,255,.09),rgba(255,255,255,.035));border:1px solid var(--line)}
+    .stat label{display:block;color:#bcb3d7;font-size:11px;margin-bottom:5px}
+    .stat strong{font-size:18px;color:#fff;font-weight:800}
+    .sectionhead{display:flex;align-items:center;gap:10px;text-align:left;margin:24px 0 12px;font-size:14px;font-weight:800}
+    .sectionhead:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,rgba(190,150,255,.55),transparent)}
+    .features{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+    .feature{display:flex;align-items:center;gap:9px;padding:12px 11px;text-align:left;border-radius:15px;background:rgba(255,255,255,.045);border:1px solid var(--line);font-size:12px;font-weight:700;color:#eeeaff}
+    .feature i{font-style:normal;width:29px;height:29px;flex:0 0 29px;display:grid;place-items:center;border-radius:10px;background:rgba(155,92,255,.2);font-size:15px}
+    .cta-wrap{margin:24px 0 15px}
+    .cta{position:relative;display:flex;align-items:center;justify-content:center;gap:11px;width:100%;padding:17px 18px;border-radius:17px;text-decoration:none;color:#fff;font-size:17px;font-weight:900;letter-spacing:.2px;background:linear-gradient(100deg,#7b43ee,#b14fff 52%,#e35ec9);box-shadow:0 12px 30px rgba(149,77,255,.3),inset 0 1px rgba(255,255,255,.35);transition:transform .2s,filter .2s}
+    .cta:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .download-icon{font-size:21px}
+    .trust{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;color:#c8c1dd;font-size:11px;font-weight:600}
+    .trust span{display:flex;align-items:center;gap:5px}
+    .footer{padding:14px 18px;text-align:center;border-top:1px solid var(--line);color:#9e96b9;font-size:10px;line-height:1.6}
+    @media(max-width:380px){.inner{padding:25px 17px 22px}.logo{width:66px;height:66px;border-radius:20px}h1{font-size:28px}.headline{font-size:19px}.feature{font-size:11px;padding:10px 8px}}
+    @media(prefers-reduced-motion:no-preference){.card{animation:rise .65s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}}
+  </style>
 </head>
-<body class="min-h-screen bg-gradient-to-br from-[#fffaf0] via-[#fff4df] to-[#f8e8d9] flex items-center justify-center p-4 sm:p-6 font-sans antialiased">
+<body>
+  <div class="shell">
+    <div class="glow"></div>
+    <main class="card">
+      <div class="topline"></div>
+      <div class="inner">
+        <div class="brandrow">
+          <div class="logo" aria-label="Sky Bazar logo">SB</div>
+          <div class="brand">
+            <small>WELCOME TO</small>
+            <h1>SKY <span>BAZAR</span></h1>
+            <small style="margin:6px 0 0;letter-spacing:1.6px">OFFICIAL APP</small>
+          </div>
+        </div>
+        <div class="pill"><span class="dot"></span> APP EXPERIENCE</div>
+        <h2 class="headline">आपका पसंदीदा प्लेटफॉर्म,<br>अब एक नए अंदाज़ में</h2>
+        <p class="sub">Simple interface • Smooth experience • Easy access</p>
 
-    <!-- Main Centered Card Container -->
-    <main class="relative w-full max-w-[420px] overflow-hidden border border-[#e8c982] bg-gradient-to-b from-[#fffef9] via-[#fffaf0] to-[#fff4e7] rounded-[2rem] shadow-card px-6 py-8 sm:px-8 sm:py-10 text-center transition-all duration-300">
-        
-        <!-- Circular App Logo -->
-        <div class="flex justify-center mb-4">
-            <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full border-2 border-[#e8c982] shadow-md overflow-hidden bg-[#fff8e9] flex items-center justify-center">
-                <!-- Replace the src below with your actual logo image URL -->
-                <img 
-                    src="https://placehold.co/120x120/8f1d22/fff3d6?text=Sky+Bazar" 
-                    alt="Sky Bazar Logo" 
-                    class="w-full h-full object-cover"
-                    onerror="this.onerror=null; this.src='https://placehold.co/120x120/2b479b/ffffff?text=SB';"
-                >
-            </div>
+        <div class="stats">
+          <div class="stat"><label>जमा राशि</label><strong>₹100 से</strong></div>
+          <div class="stat"><label>निकासी राशि</label><strong>₹1,000 से</strong></div>
         </div>
 
-        <!-- App Title -->
-        <h1 class="text-3xl sm:text-[34px] font-extrabold text-[#8f1d22] tracking-tight leading-tight">
-            Sky bazar
-        </h1>
-
-        <!-- Downloads Counter -->
-        <p class="text-gray-600 text-sm sm:text-[15px] font-medium tracking-wide mt-2">
-            --- 487K+ DOWNLOADS ---
-        </p>
-
-        <!-- Tagline -->
-        <p class="text-gray-600 text-[15px] sm:text-base font-medium mt-1.5">
-            India's <span class="text-[#b78324] font-bold">No.1</span> Online <span class="text-amber-500 font-bold">Matka</span> Application
-        </p>
-
-        <!-- Features Section -->
-        <section class="mt-7 text-left px-1 sm:px-2">
-            <!-- Hindi Heading -->
-            <h2 class="text-[#a9272c] text-xl sm:text-[22px] font-bold mb-4">
-                विशेषताएँ :-
-            </h2>
-
-            <!-- Features List -->
-            <ul class="space-y-3.5 text-[#542b25] font-bold text-base sm:text-[17px]">
-                <li class="flex items-center gap-3">
-                    <span class="text-xl leading-none select-none" aria-hidden="true">📊</span>
-                    <span>Deposit - ₹100</span>
-                </li>
-                <li class="flex items-center gap-3">
-                    <span class="text-xl leading-none select-none" aria-hidden="true">🎯</span>
-                    <span>Withdrawal – ₹1000</span>
-                </li>
-                <li class="flex items-center gap-3">
-                    <span class="text-xl leading-none select-none" aria-hidden="true">💰</span>
-                    <span>Minimum bet 5 into</span>
-                </li>
-                <li class="flex items-center gap-3">
-                    <span class="text-xl leading-none select-none" aria-hidden="true">🔒</span>
-                    <span>Secured &amp; Play</span>
-                </li>
-                <li class="flex items-center gap-3">
-                    <span class="text-xl leading-none select-none" aria-hidden="true">📞</span>
-                    <span>24×7 Help Support</span>
-                </li>
-            </ul>
-        </section>
-
-        <!-- Download CTA Button -->
-        <div class="mt-8 mb-5">
-            <a
-                id="downloadBtn"
-                href="/skybazar1.3.apk"
-                download="skybazar1.3.apk"
-                class="inline-flex items-center justify-center px-9 py-3.5 rounded-full bg-gradient-to-b from-[#c7463e] via-[#ad292f] to-[#841b24] text-white font-bold text-lg shadow-cta hover:brightness-110 active:scale-95 transition-all duration-200 cursor-pointer focus:outline-none focus:ring-4 focus:ring-[#efc875]"
-            >
-                Download App
-            </a>
+        <div class="sectionhead">ऐप की खास बातें</div>
+        <div class="features">
+          <div class="feature"><i>⚡</i><span>Fast &amp; Smooth</span></div>
+          <div class="feature"><i>🔐</i><span>Secure Access</span></div>
+          <div class="feature"><i>📱</i><span>Mobile Friendly</span></div>
+          <div class="feature"><i>🎧</i><span>Help Support</span></div>
         </div>
 
-        <!-- Bottom Info & Highlights -->
-        <div class="space-y-1.5">
-            <p class="text-red-600 font-bold text-base sm:text-[17px]">
-                24×7 Customer Support
-            </p>
-            <p class="text-[#bd8b2c] font-bold text-[15px] sm:text-base flex items-center justify-center gap-1">
-                <span>⚡</span>
-                <span>Hurry! Limited-time bonus for new users</span>
-                <span>⚡</span>
-            </p>
-            <p class="text-gray-500 text-xs sm:text-[13px] pt-2.5 font-medium">
-                Minimum Deposit ₹100 &bull; Minimum Withdrawal ₹1000
-            </p>
+        <div class="cta-wrap">
+          <a class="cta" id="downloadBtn" href="/skybazar1.3.apk" download="skybazar1.3.apk">
+            <span class="download-icon">↓</span> Download App
+          </a>
         </div>
+        <div class="trust">
+          <span>✦ Easy to Use</span><span>✦ Quick Access</span><span>✦ 24×7 Support</span>
+        </div>
+      </div>
+      <div class="footer">Sky Bazar App · Please use responsibly</div>
     </main>
-
-    <script>
-        // The APK is hosted in this repository's public root.
-        // The same-origin download attribute prompts a direct file download.
-    </script>
+  </div>
 </body>
 </html>
